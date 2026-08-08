@@ -1,0 +1,4 @@
+Name: Hema Rangappa
+College: Bangalore Institute of Technology
+Department: Electrical and Electronics Engineering
+CGPA: 8.1
